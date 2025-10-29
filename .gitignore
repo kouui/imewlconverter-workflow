@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# mypy
+.mypy_cache/
+
+# ruff
+.ruff_cache/
+
+# nox
+.nox/
+
+# prompt files
+.github/*-instructions.md
+.github/STYLE_GUIDE*.md
+instructions/
+reference/
+tmp/
+backup/
+backups/
+.claude/
+CLAUDE.md
+.gemini/
+GEMINI.md
+.specify/
+
+# data
+data/
+output/
+outputs/
+
+# keys
+.env

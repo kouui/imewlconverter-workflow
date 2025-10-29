@@ -1,0 +1,7 @@
+[submodule "lexicon"]
+	path = lexicon
+	url = https://github.com/skrik2/lexicon.git
+	branch = main
+[submodule "imewlconverter"]
+	path = imewlconverter
+	url = https://github.com/studyzy/imewlconverter.git
